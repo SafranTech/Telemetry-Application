@@ -1,0 +1,42 @@
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.exe.config
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.exe
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.pdb
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.AssemblyReference.cache
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech_Telemetri.Form1.resources
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech_Telemetri.Properties.Resources.resources
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.GenerateResource.cache
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.CoreCompileInputs.cache
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.exe
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.pdb
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.dll
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ExcelNumberFormat.dll
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\System.IO.Packaging.dll
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.pdb
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.xml
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ExcelNumberFormat.xml
+C:\Users\Ryzevz\source\repos\d\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.CopyComplete
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.exe.config
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.exe
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\SafranTech Telemetri.pdb
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.dll
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\System.IO.Packaging.dll
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.pdb
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ClosedXML.xml
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.AssemblyReference.cache
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.SuggestedBindingRedirects.cache
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech_Telemetri.Form1.resources
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech_Telemetri.Properties.Resources.resources
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.GenerateResource.cache
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.CoreCompileInputs.cache
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.CopyComplete
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.exe
+C:\Users\ryzef\Desktop\SafranTech Telemetri\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.pdb
+C:\Users\ryze\Desktop\SafranTech Telemetri yeni1\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.csproj.AssemblyReference.cache
+C:\Users\ryze\Desktop\SafranTech Telemetri yeni1\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.exe
+C:\Users\ryze\Desktop\SafranTech Telemetri yeni1\SafranTech Telemetri\obj\Debug\SafranTech Telemetri.pdb
