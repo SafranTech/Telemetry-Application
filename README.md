@@ -1,6 +1,6 @@
 # Telemetry-Application
 
-**Telemetry Application for Electric Vehicle Races — Efficiency Challenge**
+**Telemetry Application for Electric Vehicle Races — Teknofest Efficiency Challenge**
 
 ---
 
